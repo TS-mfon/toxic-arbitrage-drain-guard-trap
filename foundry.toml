@@ -1,0 +1,10 @@
+[profile.default]
+src="src"
+test="test"
+out="out"
+libs=["lib"]
+solc_version="0.8.20"
+optimizer=true
+optimizer_runs=500
+fuzz.runs=512
+
